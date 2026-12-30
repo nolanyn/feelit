@@ -35,6 +35,7 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 
 | Feature | What you get |
 |---|---|
+| **Arabic or English** | The whole app in either language. Change it from settings or the first screen |
 | **Arabic subtitles** | They show up on their own. If they're off, you can fix the timing while you watch |
 | **Ratings** | IMDb and Letterboxd on the poster, with Rotten Tomatoes, Metacritic and others on the movie page |
 | **Watchlist** | Type your Letterboxd username and your watchlist shows up on the home page |
@@ -44,6 +45,8 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Skip** | Intros and end credits, once you turn it on in Settings |
 | **Content notes** | When a movie starts you see what's in it, like violence or language, then it goes away |
 | **Type from your phone** | Scan the code on the TV and type there instead of using the remote |
+| **No subscription** | Torrent sources from your add-ons play right in the app on Android, Windows, Mac and Linux, once you turn them on |
+| **Swipe** | On a phone, swipe up and down for brightness and sound, and sideways to move through the film |
 | **Your look** | Colors, fonts and the order of the home page are up to you |
 
 <table>
@@ -74,11 +77,11 @@ The app talks to your add-ons, and to these:
 | Content notes | Tiffara, only for the movie you're playing, and you can turn it off |
 | Skipping | TheIntroDB and IntroDB, if you turn it on |
 | Profile pictures | Wallhaven and Steam, when you're choosing one |
-| Trailers | YouTube, when you open one |
+| Trailers and the how-to clip | YouTube, when you open one |
 | Bringing your library over | Stremio or Nuvio, if you ask for it |
 | Updates | GitHub |
 
-On Android, if you play a torrent source your device connects to other people's devices and they can see your IP address. The app asks you before the first time.
+If you play a torrent source, your device connects to other people's devices and they can see your IP address. It's off until you turn it on, and the app tells you this first. Nothing is uploaded from your device.
 
 ## Credits
 

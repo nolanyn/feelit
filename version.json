@@ -1,53 +1,59 @@
 {
  "android": {
-  "v": "2.5.5",
-  "text": "التخزين المؤقت صار أقوى، خصوصًا مع أفلام 4K.",
-  "quiet": 1
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
+  "quiet": 1,
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
  },
  "windows": {
-  "v": "2.5.5",
-  "text": "التخزين المؤقت صار أقوى، خصوصًا مع أفلام 4K.",
-  "sha256": "a5f84769a3e959a8cc5e1406bf755b120a27cd2fe960078f78223e684a9631bb",
-  "size": 102585993,
-  "quiet": 1
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
+  "sha256": "b777ff847e6171d90b3e8ec76ae6582f74470ceecf490677074688e2b74d4c26",
+  "size": 102615764,
+  "quiet": 1,
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
  },
  "mac": {
-  "v": "2.5.5",
-  "text": "التخزين المؤقت صار أقوى، خصوصًا مع أفلام 4K.",
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
   "arm64": {
-   "sha256": "007c80665fde4524af4285939252398f594d529ae323117ab63f86c5b551775e",
-   "size": 104674534
+   "sha256": "c98903e24fc0bc138b2266d71960d6d417f4175d1f9ff21c2caf7d71b339b3a2",
+   "size": 104844034
   },
   "intel": {
-   "sha256": "a641648ca0194c8744634f0ef030773086a4fa3f5c3b811348370aaf9448eb39",
-   "size": 100469488
+   "sha256": "3e2395d41d133a85601e4c58eda7760c6d5053194d003e5a658dcacdf0612028",
+   "size": 100593533
   },
-  "quiet": 1
+  "quiet": 1,
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
  },
  "linux": {
-  "v": "2.5.5",
-  "text": "التخزين المؤقت صار أقوى، خصوصًا مع أفلام 4K.",
-  "sha256": "51801b126895ed9caff0e285d9d2c1e2a4382e47c689ad4226b321ce99972067",
-  "size": 101026296,
-  "quiet": 1
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
+  "sha256": "7787f03bae2c54e0acffcb1bf19e9dce61f17445d4442583327a36394c5da2bd",
+  "size": 101067256,
+  "quiet": 1,
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
  },
  "lg": {
-  "v": "2.5.1",
-  "text": "الرئيسية صارت أخف، وتربط Trakt، وتكتب من جوالك، وتتخطى المقدمة. وأول ما يفتح نوريك الجديد كله. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق."
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، وتشغّل التورنت بدون اشتراك، والمصادر والترجمة تتصفحها حسب الإضافة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
  },
  "samsung": {
-  "v": "2.5.1",
-  "text": "الرئيسية صارت أخف، وتربط Trakt، وتكتب من جوالك، وتتخطى المقدمة. وأول ما يفتح نوريك الجديد كله. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق."
+  "v": "2.6.0",
+  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
  },
  "app": {
-  "v": "2.5.6",
+  "v": "2.6.0",
   "text": "بعد التحديث يطلع لك وش الجديد.",
   "quiet": 1,
-  "sha256": "f0ad66d5ac2ba390c6bfdd775434356bab31a3abf5fb9b6ca54e778f35e01f8f",
-  "size": 816568,
+  "sha256": "b224d9186fee8d907544f539bdb814db3c20126ac6e07f87ad37a0287f4c1273",
+  "size": 1015368,
   "old": {
-   "sha256": "d84f0d2bc5f69d522a79080f964a9b43640310ca65ba94acb96ec02abca9e365",
-   "size": 927294
+   "sha256": "536e9f6b5648b3dd64eb1d14eed88bb718af03b86c48d586f74cc2115baa7904",
+   "size": 1115845
   },
   "base": {
    "android": "2.5.0",
@@ -56,6 +62,7 @@
    "lg": "2.3.0",
    "samsung": "2.3.0",
    "linux": "2.5.1"
-  }
+  },
+  "en": "After the update you see what is new."
  }
 }
