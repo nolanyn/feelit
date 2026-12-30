@@ -1,59 +1,58 @@
 {
  "android": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
   "quiet": 1,
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
  },
  "windows": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
-  "sha256": "b777ff847e6171d90b3e8ec76ae6582f74470ceecf490677074688e2b74d4c26",
-  "size": 102615764,
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
+  "sha256": "dcbff3af9f251a1bdca3fc60c4c221738280deaabdbbf264be0615c5573c6826",
+  "size": 102632491,
   "quiet": 1,
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
  },
  "mac": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
   "arm64": {
-   "sha256": "c98903e24fc0bc138b2266d71960d6d417f4175d1f9ff21c2caf7d71b339b3a2",
-   "size": 104844034
+   "sha256": "4f4a0209b8c82f17c62d0c8d2bdbea47ece2a3e1f5c306a8742c6c582e62c22e",
+   "size": 104732174
   },
   "intel": {
-   "sha256": "3e2395d41d133a85601e4c58eda7760c6d5053194d003e5a658dcacdf0612028",
-   "size": 100593533
+   "sha256": "a371174c5b7f2307c1ba23b2e8636a5f39c1cc50e67302ae7ee1b288d76d687d",
+   "size": 100494197
   },
   "quiet": 1,
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
  },
  "linux": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة.",
-  "sha256": "7787f03bae2c54e0acffcb1bf19e9dce61f17445d4442583327a36394c5da2bd",
-  "size": 101067256,
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
+  "sha256": "955488ba2f348d56a642925b30770cfbe798b38b96c6495af3ef42faa43d9e44",
+  "size": 101079544,
   "quiet": 1,
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes."
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
  },
  "lg": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، وتشغّل التورنت بدون اشتراك، والمصادر والترجمة تتصفحها حسب الإضافة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
  },
  "samsung": {
-  "v": "2.6.0",
-  "text": "فيه إنجليزي الحين، والمصادر والترجمة تتصفحها حسب الإضافة، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "English is here, sources and subtitles sort by add-on, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
  },
  "app": {
-  "v": "2.6.0",
-  "text": "بعد التحديث يطلع لك وش الجديد.",
-  "quiet": 1,
-  "sha256": "b224d9186fee8d907544f539bdb814db3c20126ac6e07f87ad37a0287f4c1273",
-  "size": 1015368,
+  "v": "2.7.0",
+  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، والمصدر اللي تختاره ما يتغير من نفسه.",
+  "sha256": "a0e65daecc3f2416de838886728137df782bacb946058b33ecac6d3cee37f137",
+  "size": 1084532,
   "old": {
-   "sha256": "536e9f6b5648b3dd64eb1d14eed88bb718af03b86c48d586f74cc2115baa7904",
-   "size": 1115845
+   "sha256": "7e378fddebce61891ab5fcba2852b5af27c19ae687287f099f128b771b02784e",
+   "size": 1193806
   },
   "base": {
    "android": "2.5.0",
@@ -63,6 +62,6 @@
    "samsung": "2.3.0",
    "linux": "2.5.1"
   },
-  "en": "After the update you see what is new."
+  "en": "Films start faster, your profiles move to any device with a code, and the source you pick stays the one you picked."
  }
 }

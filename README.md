@@ -42,7 +42,9 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Posters and photos** | Change the poster of any movie, and the photo of any actor or director |
 | **Feel it** | Not sure what to watch? Pick a mood and it finds you a movie |
 | **Profiles** | Everyone gets their own library and history, with a 4-digit PIN if they want one |
-| **Skip** | Intros and end credits, once you turn it on in Settings |
+| **Backup** | Move everyone's profile to another device with a code, or keep it all in one file |
+| **Skip** | Intros, recaps and end credits, anime included. Press a button or let it happen on its own, once you turn it on in Settings |
+| **Anime** | Browse by kind, studio and season, once you turn it on in Settings |
 | **Content notes** | When a movie starts you see what's in it, like violence or language, then it goes away |
 | **Type from your phone** | Scan the code on the TV and type there instead of using the remote |
 | **No subscription** | Torrent sources from your add-ons play right in the app on Android, Windows, Mac and Linux, once you turn them on |
@@ -75,7 +77,7 @@ The app talks to your add-ons, and to these:
 | Your Letterboxd watchlist | Letterboxd, if you type your username |
 | Subtitles | Your add-ons and SubSense |
 | Content notes | Tiffara, only for the movie you're playing, and you can turn it off |
-| Skipping | TheIntroDB and IntroDB, if you turn it on |
+| Skipping | TheIntroDB, IntroDB and AniSkip, with AniList and arm.haglund.dev for anime episode numbers, if you turn it on |
 | Profile pictures | Wallhaven and Steam, when you're choosing one |
 | Trailers and the how-to clip | YouTube, when you open one |
 | Bringing your library over | Stremio or Nuvio, if you ask for it |
