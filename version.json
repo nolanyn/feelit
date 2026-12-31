@@ -1,58 +1,70 @@
 {
  "android": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
   "quiet": 1,
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  },
  "windows": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
-  "sha256": "dcbff3af9f251a1bdca3fc60c4c221738280deaabdbbf264be0615c5573c6826",
-  "size": 102632491,
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "sha256": "53794c3d3ca86a3166e580d013ff23e93e623aa75aefe46ee20c46e9a186581f",
+  "size": 102724908,
   "quiet": 1,
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  },
  "mac": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
   "arm64": {
-   "sha256": "4f4a0209b8c82f17c62d0c8d2bdbea47ece2a3e1f5c306a8742c6c582e62c22e",
-   "size": 104732174
+   "sha256": "a91ca49b02c24c120a4bd0ceb3298cc26bc511253b166dccf3aab0c274407f4f",
+   "size": 104713670
   },
   "intel": {
-   "sha256": "a371174c5b7f2307c1ba23b2e8636a5f39c1cc50e67302ae7ee1b288d76d687d",
-   "size": 100494197
+   "sha256": "a725e1f146df35869c7281bad8c5431d732d13d171af2d15b987bb27c58e1dc3",
+   "size": 100419193
   },
   "quiet": 1,
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  },
  "linux": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة.",
-  "sha256": "955488ba2f348d56a642925b30770cfbe798b38b96c6495af3ef42faa43d9e44",
-  "size": 101079544,
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "sha256": "d008f6ee73aeb3ffe7c77d812c0c689ff089e7514e0e9646d83ca0a3b98636e1",
+  "size": 101157368,
   "quiet": 1,
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  },
  "lg": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app."
  },
  "samsung": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، وإصلاحات كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Films start faster, your profiles move to any device with a code, and a lot of fixes. Install it the way you did the first time, and after that it updates inside the app."
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app."
  },
  "app": {
-  "v": "2.7.0",
-  "text": "الفيلم يبدأ أسرع، وملفاتك تنتقل لأي جهاز برمز، والمصدر اللي تختاره ما يتغير من نفسه.",
-  "sha256": "a0e65daecc3f2416de838886728137df782bacb946058b33ecac6d3cee37f137",
-  "size": 1084532,
+  "v": "2.8.0",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "sha256": "6f600ff2e83561b36a43bd384e0258711e28262991db20c3a30bc445fd3f88b9",
+  "size": 1350083,
   "old": {
-   "sha256": "7e378fddebce61891ab5fcba2852b5af27c19ae687287f099f128b771b02784e",
-   "size": 1193806
+   "sha256": "3f5ca535e7ae8bff7435749386f94df9fba15d545d20f5314bd31f13ec270983",
+   "size": 1482537
   },
   "base": {
    "android": "2.5.0",
@@ -62,6 +74,8 @@
    "samsung": "2.3.0",
    "linux": "2.5.1"
   },
-  "en": "Films start faster, your profiles move to any device with a code, and the source you pick stays the one you picked."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  }
 }

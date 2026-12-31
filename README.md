@@ -29,17 +29,26 @@ On Linux it adds itself to your apps menu, and you can remove it from there with
 1. Open the app and paste your add-on link. It ends with `manifest.json`
 2. Pick a movie and press play
 
+New to add-ons? The app has a page called "How the app works" that explains them from zero: what an add-on is, what happens when you press on a movie, and what you need.
+
 Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 
 ## What it does
 
 | Feature | What you get |
 |---|---|
-| **Arabic or English** | The whole app in either language. Change it from settings or the first screen |
-| **Arabic subtitles** | They show up on their own. If they're off, you can fix the timing while you watch |
+| **Release times** | When the next episode comes out, to the hour and in your time zone, and when a movie does. It tells you once it's out |
+| **Pick up anywhere** | Start an episode on the TV and go on from the same minute on your computer or phone |
+| **Watch together** | The same movie at the same moment with a friend, each of you at home |
+| **Watch offline** | Download a movie or an episode on Android and computers |
+| **TorBox and Real-Debrid** | Paste your key once in Settings and all your add-ons use it. You don't have to have one |
+| **Trakt** | Your library, history, ratings and lists, synced both ways |
+| **Languages** | Arabic, English, French and Spanish |
+| **Subtitles** | They show up on their own and line themselves up. You can also fix the timing, and change the font, size, colour and brightness |
 | **Ratings** | IMDb and Letterboxd on the poster, with Rotten Tomatoes, Metacritic and others on the movie page |
-| **Watchlist** | Type your Letterboxd username and your watchlist shows up on the home page |
-| **Posters and photos** | Change the poster of any movie, and the photo of any actor or director |
+| **Watchlist** | Type your Letterboxd username and the whole of your watchlist shows up on the home page |
+| **Posters and photos** | Tall, square or wide. Change the poster of any movie, and the photo of any actor or director |
+| **Device test** | Measures your internet, checks what your device can play, and marks the sources that suit it |
 | **Feel it** | Not sure what to watch? Pick a mood and it finds you a movie |
 | **Profiles** | Everyone gets their own library and history, with a 4-digit PIN if they want one |
 | **Backup** | Move everyone's profile to another device with a code, or keep it all in one file |
@@ -52,6 +61,10 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Your look** | Colors, fonts and the order of the home page are up to you |
 
 <table>
+<tr>
+<td><img src="pics/times.jpg" alt="Release times"><br>Release times (sample dates)</td>
+<td><img src="pics/first.jpg" alt="The first screen"><br>The first screen</td>
+</tr>
 <tr>
 <td width="50%"><img src="pics/who.jpg" alt="Choosing a profile"><br>Everyone has a profile</td>
 <td width="50%"><img src="pics/film.jpg" alt="A movie page"><br>The movie page</td>
@@ -73,6 +86,11 @@ The app talks to your add-ons, and to these:
 | For | It uses |
 |---|---|
 | Movie info and pictures | TMDB, Cinemeta, Metahub, Wikipedia and Wikidata |
+| Release times | TMDB for the day and Trakt for the hour |
+| Watching together, and picking up on another device | Free public message servers (EMQX, HiveMQ, Eclipse, Mosquitto). All that goes through them is what you're watching and where you are in it, encrypted with your code. Off until you make a code |
+| Your debrid account | TorBox or Real-Debrid, if you add a key. The key stays on your device |
+| Trakt | Your own account, if you link it |
+| Device test | Cloudflare, only when you run it |
 | Ratings | IMDb through Cinemeta, Letterboxd and Trakt |
 | Your Letterboxd watchlist | Letterboxd, if you type your username |
 | Subtitles | Your add-ons and SubSense |
@@ -87,9 +105,9 @@ If you play a torrent source, your device connects to other people's devices and
 
 ## Credits
 
-- Player: [mpv](https://mpv.io), [FFmpeg](https://ffmpeg.org), [Electron](https://www.electronjs.org) and [AndroidX Media3](https://github.com/androidx/media), with the subtitle reader from [NuvioWeb](https://nuvio.tv)
+- Player: [mpv](https://mpv.io), [FFmpeg](https://ffmpeg.org), [Electron](https://www.electronjs.org), [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) and [AndroidX Media3](https://github.com/androidx/media), with the subtitle reader from [NuvioWeb](https://nuvio.tv)
 - Intro times: TheIntroDB and IntroDB
-- Fonts: Thmanyah (© Thmanyah), plus IBM Plex, Tajawal, Cairo, Almarai and others
+- Fonts: Thmanyah (© Thmanyah), plus IBM Plex, Tajawal, Cairo, Almarai and others. For Latin subtitles: Jost, Montserrat, EB Garamond, Cormorant Garamond and Spectral, all under the [SIL Open Font License](https://openfontlicense.org)
 - Icons: [Lucide](https://lucide.dev)
 - The screenshots show Tears of Steel and Big Buck Bunny, © Blender Foundation, CC BY, along with some old silent films
 
