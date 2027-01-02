@@ -40,11 +40,13 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Release times** | When the next episode comes out, to the hour and in your time zone, and when a movie does. It tells you once it's out |
 | **Pick up anywhere** | Start an episode on the TV and go on from the same minute on your computer or phone |
 | **Watch together** | The same movie at the same moment with a friend, each of you at home |
-| **Watch offline** | Download a movie or an episode on Android and computers |
+| **Watch offline** | Download a movie or an episode on Android and computers. On a computer you pick the folder |
+| **Trailers** | They play inside the app on phones, computers and Android TV |
+| **Other players** | Rather use VLC, MPC-HC or another player? Pick it once in Settings |
 | **TorBox and Real-Debrid** | Paste your key once in Settings and all your add-ons use it. You don't have to have one |
 | **Trakt** | Your library, history, ratings and lists, synced both ways |
-| **Languages** | Arabic, English, French and Spanish |
-| **Subtitles** | They show up on their own and line themselves up. You can also fix the timing, and change the font, size, colour and brightness |
+| **Languages** | Arabic, English, French, Spanish, Portuguese (Portugal and Brazil), German and Turkish |
+| **Subtitles** | They show up on their own and line themselves up. You can also fix the timing, save them as a file, and change the font, size, colour and brightness |
 | **Ratings** | IMDb and Letterboxd on the poster, with Rotten Tomatoes, Metacritic and others on the movie page |
 | **Watchlist** | Type your Letterboxd username and the whole of your watchlist shows up on the home page |
 | **Posters and photos** | Tall, square or wide. Change the poster of any movie, and the photo of any actor or director |
@@ -52,7 +54,7 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Feel it** | Not sure what to watch? Pick a mood and it finds you a movie |
 | **Profiles** | Everyone gets their own library and history, with a 4-digit PIN if they want one |
 | **Backup** | Move everyone's profile to another device with a code, or keep it all in one file |
-| **Skip** | Intros, recaps and end credits, anime included. Press a button or let it happen on its own, once you turn it on in Settings |
+| **Skip** | Intros, recaps and end credits, anime included. A button shows up and it's up to you, once you turn it on in Settings |
 | **Anime** | Browse by kind, studio and season, once you turn it on in Settings |
 | **Content notes** | When a movie starts you see what's in it, like violence or language, then it goes away |
 | **Type from your phone** | Scan the code on the TV and type there instead of using the remote |
@@ -85,7 +87,7 @@ The app talks to your add-ons, and to these:
 
 | For | It uses |
 |---|---|
-| Movie info and pictures | TMDB, Cinemeta, Metahub, Wikipedia and Wikidata |
+| Movie info and pictures | TMDB, Cinemeta, Metahub, TVmaze, Wikipedia and Wikidata |
 | Release times | TMDB for the day and Trakt for the hour |
 | Watching together, and picking up on another device | Free public message servers (EMQX, HiveMQ, Eclipse, Mosquitto). All that goes through them is what you're watching and where you are in it, encrypted with your code. Off until you make a code |
 | Your debrid account | TorBox or Real-Debrid, if you add a key. The key stays on your device |
@@ -108,6 +110,7 @@ If you play a torrent source, your device connects to other people's devices and
 - Player: [mpv](https://mpv.io), [FFmpeg](https://ffmpeg.org), [Electron](https://www.electronjs.org), [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm) and [AndroidX Media3](https://github.com/androidx/media), with the subtitle reader from [NuvioWeb](https://nuvio.tv)
 - Intro times: TheIntroDB and IntroDB
 - Fonts: Thmanyah (© Thmanyah), plus IBM Plex, Tajawal, Cairo, Almarai and others. For Latin subtitles: Jost, Montserrat, EB Garamond, Cormorant Garamond and Spectral, all under the [SIL Open Font License](https://openfontlicense.org)
+- Extra series posters: [TVmaze](https://www.tvmaze.com), CC BY-SA
 - Icons: [Lucide](https://lucide.dev)
 - The screenshots show Tears of Steel and Big Buck Bunny, © Blender Foundation, CC BY, along with some old silent films
 

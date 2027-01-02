@@ -1,70 +1,94 @@
 {
  "android": {
-  "v": "2.8.0",
-  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
   "quiet": 1,
-  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
-  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
-  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
  },
  "windows": {
-  "v": "2.8.0",
-  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
-  "sha256": "53794c3d3ca86a3166e580d013ff23e93e623aa75aefe46ee20c46e9a186581f",
-  "size": 102724908,
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
+  "sha256": "fa2b1a051aaa5cbb2bdf1296e8606ca2bee393f377418e055c3542eb42a2a140",
+  "size": 102741439,
   "quiet": 1,
-  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
-  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
-  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
  },
  "mac": {
-  "v": "2.8.0",
-  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
   "arm64": {
-   "sha256": "a91ca49b02c24c120a4bd0ceb3298cc26bc511253b166dccf3aab0c274407f4f",
-   "size": 104713670
+   "sha256": "30c8781986433bf7a30c4e003749882549448f6585f8f4bc0e828e7008214092",
+   "size": 104772918
   },
   "intel": {
-   "sha256": "a725e1f146df35869c7281bad8c5431d732d13d171af2d15b987bb27c58e1dc3",
-   "size": 100419193
+   "sha256": "37b03482abce050ae4f8a2c97e8e9db7aff654e3c4c6e2d725f8c31f8d12d81f",
+   "size": 100456193
   },
   "quiet": 1,
-  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
-  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
-  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
  },
  "linux": {
-  "v": "2.8.0",
-  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
-  "sha256": "d008f6ee73aeb3ffe7c77d812c0c689ff089e7514e0e9646d83ca0a3b98636e1",
-  "size": 101157368,
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
+  "sha256": "4ff8181dbf080bf7af976780c85acb0130409f80314b427be9cb2e08001a1ed2",
+  "size": 101181944,
   "quiet": 1,
-  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
-  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
-  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
  },
  "lg": {
-  "v": "2.8.3",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step. Install it the way you did the first time, and after that it updates inside the app.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso. Instálala como la primera vez, y después se actualiza dentro de la app."
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l'appli.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais. Instale como da primeira vez; depois ele se atualiza dentro do app.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais. Instale como da primeira vez; depois atualiza-se dentro da app.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr. Installiere sie wie beim ersten Mal, danach aktualisiert sie sich in der App.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası. Bu sefer ilk seferki gibi kur, sonra güncelleme uygulamanın içinden olur."
  },
  "samsung": {
-  "v": "2.8.3",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step. Install it the way you did the first time, and after that it updates inside the app.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso. Instálala como la primera vez, y después se actualiza dentro de la app."
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l'appli.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais. Instale como da primeira vez; depois ele se atualiza dentro do app.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais. Instale como da primeira vez; depois atualiza-se dentro da app.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr. Installiere sie wie beim ersten Mal, danach aktualisiert sie sich in der App.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası. Bu sefer ilk seferki gibi kur, sonra güncelleme uygulamanın içinden olur."
  },
  "app": {
-  "v": "2.8.3",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة.",
-  "sha256": "784aaf9e6625d2f717921724ba70cee90a50414c777b49a992e914b9b2299649",
-  "size": 1391019,
+  "v": "2.9.0",
+  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
+  "sha256": "caf6875cd1d7acb8480c9a979408c38dcad6cca58834057fa03a0e76b0ad21cc",
+  "size": 1455603,
   "old": {
-   "sha256": "806e7bf42415aef711b6cd6f6c99e5d8c02382c70cce0c3791a0ef4c3e5c35db",
-   "size": 1526294
+   "sha256": "7722c7576d2c5ddacdebdcbb23724af3156a7daeb892fe6118e891a42ac33bd1",
+   "size": 1592981
   },
   "base": {
    "android": "2.5.0",
@@ -75,9 +99,12 @@
    "linux": "2.5.1",
    "ios": "2.8.1"
   },
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso.",
-  "quiet": 1
+  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
+  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
+  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
+  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
+  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
  }
 }
