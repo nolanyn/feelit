@@ -44,27 +44,27 @@
   "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  },
  "lg": {
-  "v": "2.8.2",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step. Install it the way you did the first time, and after that it updates inside the app.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso. Instálala como la primera vez, y después se actualiza dentro de la app."
+  "v": "2.8.1",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app."
  },
  "samsung": {
-  "v": "2.8.2",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step. Install it the way you did the first time, and after that it updates inside the app.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso. Instálala como la primera vez, y después se actualiza dentro de la app."
+  "v": "2.8.1",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة. ثبّته هالمرة مثل أول مرة، وبعدها التحديث يصير من داخل التطبيق.",
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more. Install it the way you did the first time, and after that it updates inside the app.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus. Installe-la comme la première fois, ensuite elle se met à jour dans l’appli.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más. Instálala como la primera vez, y después se actualiza dentro de la app."
  },
  "app": {
-  "v": "2.8.2",
-  "text": "صلّحنا «شيّك على النت» والصفوف اللي ما تظهر، وإضافتك تنفحص أول ما تضيفها، والشروحات صارت خطوة خطوة.",
-  "sha256": "5d4a44ca29fb1e3d41556cf9a84682d9a77e0524b7cb222cfb87ce238212cc7e",
-  "size": 1390883,
+  "v": "2.8.1",
+  "text": "مواعيد الحلقات والأفلام، وتكمّل من جهاز ثاني بنفس الدقيقة، وتشوف مع خويك، وأشياء كثيرة.",
+  "sha256": "1ec768a37c47194eb4f3da491fec56ee7b2c0c65d113cb8b34896de49b6ae732",
+  "size": 1350580,
   "old": {
-   "sha256": "3099b406522d2f21b91e495711a0b35a675f6c056e4caaa731366a007bbec51b",
-   "size": 1526158
+   "sha256": "be6b69415a6a264e5a2b1dc4f9b53e3d822b5740ac8891ccc8cf7295679cbc21",
+   "size": 1483049
   },
   "base": {
    "android": "2.5.0",
@@ -72,11 +72,10 @@
    "mac": "2.5.0",
    "lg": "2.3.0",
    "samsung": "2.3.0",
-   "linux": "2.5.1",
-   "ios": "2.8.1"
+   "linux": "2.5.1"
   },
-  "en": "Fixed: the app saying your net is down when it is not, and missing rows. Add-ons are checked as you add them, and the guides go step by step.",
-  "fr": "Corrigé : l’app qui annonçait une coupure alors que la connexion marchait, et les rangées manquantes. Les extensions sont vérifiées dès l’ajout, et les guides avancent pas à pas.",
-  "es": "Arreglado: el aviso de que no hay red cuando sí la hay, y las filas que faltaban. Las extensiones se comprueban al añadirlas y las guías van paso a paso."
+  "en": "Release times, picking up on another device, watching with a friend, and a lot more.",
+  "fr": "Les heures de sortie, la reprise sur un autre appareil, regarder à deux, et bien plus.",
+  "es": "Horas de estreno, seguir en otro dispositivo, ver con un amigo y mucho más."
  }
 }
