@@ -82,13 +82,13 @@
   "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası. Bu sefer ilk seferki gibi kur, sonra güncelleme uygulamanın içinden olur."
  },
  "app": {
-  "v": "2.9.0",
+  "v": "2.9.1",
   "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
-  "sha256": "caf6875cd1d7acb8480c9a979408c38dcad6cca58834057fa03a0e76b0ad21cc",
-  "size": 1455603,
+  "sha256": "d7d9006c265d62e581a2958d824049c43fd163247ab6867e7ae6cf5a6695235a",
+  "size": 1459038,
   "old": {
-   "sha256": "7722c7576d2c5ddacdebdcbb23724af3156a7daeb892fe6118e891a42ac33bd1",
-   "size": 1592981
+   "sha256": "aea0516e610d0b7fa99c2dae7b01a6f32d247713ac59e9cc1dff882eefca6657",
+   "size": 1596832
   },
   "base": {
    "android": "2.5.0",
@@ -105,6 +105,7 @@
   "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
   "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
   "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
-  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası."
+  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası.",
+  "quiet": 1
  }
 }
