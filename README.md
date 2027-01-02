@@ -29,7 +29,7 @@ On Linux it adds itself to your apps menu, and you can remove it from there with
 1. Open the app and paste your add-on link. It ends with `manifest.json`
 2. Pick a movie and press play
 
-New to add-ons? The app has a page called "How the app works" that explains them from zero: what an add-on is, what happens when you press on a movie, and what you need.
+New to add-ons? Open Guides in the app. Say whether you want it free or fast, and it takes you there one step at a time. When you paste your link, the app tries it and tells you if something is missing.
 
 Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 
