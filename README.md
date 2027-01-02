@@ -39,7 +39,7 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 |---|---|
 | **Release times** | When the next episode comes out, to the hour and in your time zone, and when a movie does. It tells you once it's out |
 | **Pick up anywhere** | Start an episode on the TV and go on from the same minute on your computer or phone |
-| **Watch together** | The same movie at the same moment with a friend, each of you at home |
+| **Watch together** | The same movie at the same moment with a friend, each of you at home. They scan a code and join from their browser, with no app and no add-on |
 | **Watch offline** | Download a movie or an episode on Android and computers. On a computer you pick the folder |
 | **Trailers** | They play inside the app. On older TVs they open in YouTube |
 | **Other players** | Rather use VLC, MPC-HC or another player? Pick it once in Settings |
@@ -90,6 +90,7 @@ The app talks to your add-ons, and to these:
 | Movie info and pictures | TMDB, Cinemeta, Metahub, TVmaze, Wikipedia and Wikidata |
 | Release times | TMDB for the day and Trakt for the hour |
 | Watching together, and picking up on another device | Free public message servers (EMQX, HiveMQ, Eclipse, Mosquitto). All that goes through them is what you're watching and where you are in it, encrypted with your code. Off until you make a code |
+| A friend joining from a browser | The movie goes straight from your device to theirs. Google and Cloudflare help the two devices find each other and never see it |
 | Your debrid account | TorBox or Real-Debrid, if you add a key. The key stays on your device |
 | Trakt | Your own account, if you link it |
 | Device test | Cloudflare, only when you run it |

@@ -82,13 +82,13 @@
   "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası. Bu sefer ilk seferki gibi kur, sonra güncelleme uygulamanın içinden olur."
  },
  "app": {
-  "v": "2.9.1",
-  "text": "البوستر يفتح لك الفيلم ويرجع لمكانه، والملفات والمواعيد بشكل جديد، وحجم الصورة صار له زر، وأشياء كثيرة.",
-  "sha256": "d7d9006c265d62e581a2958d824049c43fd163247ab6867e7ae6cf5a6695235a",
-  "size": 1459038,
+  "v": "2.9.2",
+  "text": "«نشوف سوا» صارت أسهل: خويك يصوّر الكود ويدخل معك من متصفحه، بدون تطبيق ولا إضافة.",
+  "sha256": "aa07c34ee984735b9bba3c751bec962355bbdf0aa8806b62b4b3c18a665342fa",
+  "size": 1471674,
   "old": {
-   "sha256": "aea0516e610d0b7fa99c2dae7b01a6f32d247713ac59e9cc1dff882eefca6657",
-   "size": 1596832
+   "sha256": "95b112f0b6e40e6e0e163faabd5c79c6ccc4b70960b680834ed231302e5ad20c",
+   "size": 1614605
   },
   "base": {
    "android": "2.5.0",
@@ -99,13 +99,12 @@
    "linux": "2.5.1",
    "ios": "2.8.1"
   },
-  "en": "A poster opens into its film, new profiles and release pages, a button for the picture size, and a lot more.",
-  "fr": "L'affiche s'ouvre sur son film, les profils et les sorties sont refaits, la taille de l'image a son bouton, et bien plus.",
-  "es": "El póster se abre en su película, perfiles y próximos estrenos nuevos, un botón para el tamaño de la imagen y mucho más.",
-  "br": "O pôster se abre no filme, telas novas de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
-  "pt": "O póster abre-se no filme, ecrãs novos de perfis e de \"Em breve\", um botão para o tamanho da imagem e muito mais.",
-  "de": "Ein Poster öffnet sich in seinen Film, Profile und „Demnächst“ sind neu, die Bildgröße hat eine eigene Taste, und vieles mehr.",
-  "tr": "Afiş filmine açılıyor, profiller ve \"Yakında\" yenilendi, görüntü boyutunun kendi düğmesi var ve daha fazlası.",
-  "quiet": 1
+  "en": "Watching together is easier: your friend scans the code and joins from their browser, with no app and no add-on.",
+  "fr": "Regarder à deux est plus simple : ton ami scanne le code et te rejoint depuis son navigateur, sans appli ni extension.",
+  "es": "Ver juntos es más fácil: tu amigo escanea el código y entra desde su navegador, sin app ni extensión.",
+  "br": "Ver juntos ficou mais fácil: seu amigo escaneia o código e entra pelo navegador, sem app e sem extensão.",
+  "pt": "Ver juntos ficou mais fácil: o seu amigo lê o código e entra pelo navegador, sem app e sem extensão.",
+  "de": "Zusammen schauen ist einfacher: Dein Freund scannt den Code und kommt über seinen Browser dazu, ohne App und ohne Add-on.",
+  "tr": "Birlikte izlemek artık daha kolay: arkadaşın kodu okutup tarayıcısından katılır, uygulama da eklenti de gerekmez."
  }
 }
