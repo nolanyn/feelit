@@ -41,7 +41,7 @@ Have a library in Stremio or Nuvio? You can bring it over once from Settings.
 | **Pick up anywhere** | Start an episode on the TV and go on from the same minute on your computer or phone |
 | **Watch together** | The same movie at the same moment with a friend, each of you at home |
 | **Watch offline** | Download a movie or an episode on Android and computers. On a computer you pick the folder |
-| **Trailers** | They play inside the app on phones, computers and Android TV |
+| **Trailers** | They play inside the app. On older TVs they open in YouTube |
 | **Other players** | Rather use VLC, MPC-HC or another player? Pick it once in Settings |
 | **TorBox and Real-Debrid** | Paste your key once in Settings and all your add-ons use it. You don't have to have one |
 | **Trakt** | Your library, history, ratings and lists, synced both ways |
